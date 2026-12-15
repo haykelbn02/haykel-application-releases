@@ -21,4 +21,4 @@ Edge gateway: reads field devices (Modbus TCP, ROC Plus, DNP3) and publishes the
 
 ## Documentation
 
-- **[System overview (PDF)](docs/BenNasr-System-Overview.pdf):** how the RTU Simulator, the PAC, OPC UA and Ignition work together, with workflow diagrams and a step-by-step demo setup.
+- **[System overview (PDF)](https://github.com/haykelbn02/haykel-application-releases/raw/main/docs/BenNasr-System-Overview.pdf):** how the RTU Simulator, the PAC, OPC UA and Ignition work together, with workflow diagrams and a step-by-step demo setup.
