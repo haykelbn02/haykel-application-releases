@@ -9,3 +9,16 @@ Multi-protocol RTU simulator (Modbus TCP, ROC Plus, DNP3) with a web UI.
 - **Download:** see [Releases](../../releases) (tags `rtu-simulator-vX.Y.Z`). Get the `-setup.exe` installer or the portable zip.
 - **Requirements:** Windows 10/11, 64-bit.
 - **License:** a license key is required. Instructions are in `CUSTOMER_GUIDE.md`, attached to each release.
+
+## BenNasr PAC
+
+Edge gateway: reads field devices (Modbus TCP, ROC Plus, DNP3) and publishes their values to an OPC UA server such as Ignition. Web UI, alarms, write-back.
+
+- **Download:** see [Releases](../../releases) (tags `bennasr-pac-vX.Y.Z`).
+  - Windows 10/11 (64-bit): `-setup.exe` installer or the portable zip.
+  - Docker: `docker-amd64.zip` for x86-64 PCs and servers, `docker-arm64.zip` for Raspberry Pi 3/4/5 (64-bit OS).
+- **License:** a license key is required. Instructions are in `CUSTOMER_GUIDE.md`, attached to each release.
+
+## Documentation
+
+- **[System overview (PDF)](docs/BenNasr-System-Overview.pdf):** how the RTU Simulator, the PAC, OPC UA and Ignition work together, with workflow diagrams and a step-by-step demo setup.
