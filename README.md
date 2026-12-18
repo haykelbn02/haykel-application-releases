@@ -4,11 +4,12 @@ Public downloads for Haykel Ben Nasr's applications. The source code is private;
 
 ## BenNasr RTU Simulator
 
-Multi-protocol RTU simulator (Modbus TCP, ROC Plus, DNP3) with a web UI.
+Multi-protocol RTU simulator (Modbus TCP, ROC Plus, DNP3) with a web UI. Device logic in Structured Text (IEC 61131-3): calculations, conditions, loops, timers and counters. CSV import and export of points.
 
 - **Download:** see [Releases](https://github.com/haykelbn02/haykel-application-releases/releases) (tags `rtu-simulator-vX.Y.Z`). Get the `-setup.exe` installer or the portable zip.
 - **Requirements:** Windows 10/11, 64-bit.
 - **License:** a license key is required. Instructions are in `CUSTOMER_GUIDE.md`, attached to each release.
+- **Guides:** [Installation and user guide](docs/rtu-simulator/CUSTOMER_GUIDE.md) · [Scripting guide](docs/rtu-simulator/SCRIPTING.md) (device logic in Structured Text, with examples).
 
 ## BenNasr PAC
 
